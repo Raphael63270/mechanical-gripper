@@ -13,7 +13,7 @@ What the gripper must grasp, target gripping force, and constraints (size, mass,
 ## Design
 
 - **Mechanism:** chosen architecture (linkages, gears, lead screw…) and rationale
-- **CAD:** software used and main views
+- **CAD:** designed in 3DEXPERIENCE (main views to be added)
 - **Sizing:** key calculations (forces, torque, stress analysis)
 
 ## Manufacturing
