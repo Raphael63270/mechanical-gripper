@@ -1,42 +1,42 @@
-# 🦾 Pince mécanique
+# Mechanical Gripper
 
-> Conception et réalisation d'une pince mécanique : de l'esquisse à la CAO, puis au prototype.
+Design and build of a mechanical gripper, from concept and CAD to a working prototype.
 
-![Statut](https://img.shields.io/badge/statut-documentation%20en%20cours-orange)
+![Status](https://img.shields.io/badge/status-documentation%20in%20progress-orange)
 
-<!-- Ajoute ici une photo ou un GIF de la pince : ![Pince](medias/photos/pince.jpg) -->
+<!-- Add a photo or GIF of the gripper here: ![Gripper](media/photos/gripper.jpg) -->
 
-## 🎯 Objectif
+## Objectives
 
-Décrire ici le besoin : ce que la pince doit saisir, l'effort visé, les contraintes (encombrement, masse, coût).
+What the gripper must grasp, target gripping force, and constraints (size, mass, cost).
 
-## ⚙️ Conception
+## Design
 
-- **Principe** : mécanisme retenu (bielles, engrenages, vis…) et pourquoi
-- **CAO** : logiciel utilisé et vues principales
-- **Dimensionnement** : calculs clés (efforts, couple, résistance des matériaux)
+- **Mechanism:** chosen architecture (linkages, gears, lead screw…) and rationale
+- **CAD:** software used and main views
+- **Sizing:** key calculations (forces, torque, stress analysis)
 
-## 🏭 Fabrication
+## Manufacturing
 
-Procédés utilisés (impression 3D, usinage, découpe laser…), matériaux et assemblage.
+Processes (3D printing, machining, laser cutting…), materials and assembly.
 
-## 🧪 Essais et résultats
+## Testing & results
 
-Tests réalisés, mesures, ce qui a marché et ce qui serait amélioré.
+Tests performed, measurements, what worked and what could be improved.
 
-## 📁 Organisation du dépôt
+## Repository structure
 
 ```
-pince-mecanique/
-├── cao/          # Fichiers CAO (pièces, assemblage, export STEP)
-├── plans/        # Mises en plan PDF
-├── calculs/      # Notes de calcul, dimensionnement
-├── medias/
-│   ├── photos/   # Photos du prototype
-│   └── videos/   # Vidéos de démonstration
+mechanical-gripper/
+├── cad/            # CAD files (parts, assembly, STEP export)
+├── drawings/       # Technical drawings (PDF)
+├── calculations/   # Design calculations and sizing
+├── media/
+│   ├── photos/     # Prototype photos
+│   └── videos/     # Demo videos
 └── README.md
 ```
 
-## 👤 Auteur
+## Author
 
-**Raphaël Lesueur**, étudiant ingénieur en génie mécanique à l'UTC.
+**Raphaël Lesueur**, Mechanical Engineering student at UTC (Université de Technologie de Compiègne).
